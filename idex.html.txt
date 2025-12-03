@@ -1,0 +1,9 @@
+<html>
+<head>
+<title>مشروع حاسوب </title>
+</head>
+<body style="background-color: lightblue>
+<p>عمل موقع</p>
+<p>اخذ درجات حاسوب </p>
+</body>
+</html>
